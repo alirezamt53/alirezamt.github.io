@@ -1,1 +1,84 @@
+Site Settings
 
+title: "Alireza Mirab Toroghi"
+name: "Alireza Mirab Toroghi"
+email: "alirezamt53@gmail.com"
+description: >-
+Personal website of Alireza Mirab Toroghi.
+Mathematics, Theoretical Physics, Artificial Intelligence,
+Science and Technology.
+
+url: "https://alirezamt53.github.io"
+baseurl: ""
+
+Theme
+
+theme: minima
+
+Language and Timezone
+
+lang: en
+timezone: Asia/Tehran
+
+Author Information
+
+author:
+name: "Alireza Mirab Toroghi"
+email: "alirezamt53@gmail.com"
+github: "alirezamt53"
+
+Social Links
+
+github_username: alirezamt53
+
+Navigation
+
+header_pages:
+
+- about.md
+- research.md
+- projects.md
+- contact.md
+
+Markdown Settings
+
+markdown: kramdown
+highlighter: rouge
+
+Plugins
+
+plugins:
+
+- jekyll-feed
+- jekyll-seo-tag
+- jekyll-sitemap
+
+SEO Settings
+
+twitter:
+card: summary
+
+social:
+name: "Alireza Mirab Toroghi"
+links:
+- "https://github.com/alirezamt53"
+
+Permalinks
+
+permalink: /:categories/:title/
+
+Exclude Files
+
+exclude:
+
+- README.md
+- Gemfile
+- Gemfile.lock
+- node_modules
+- vendor
+- .gitignore
+
+Build Settings
+
+future: false
+show_excerpts: true
