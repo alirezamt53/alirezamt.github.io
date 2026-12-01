@@ -48,11 +48,11 @@ This repository is intended to be published as a GitHub Pages personal website.
 
 Repository name:
 
-"alirezamt53.github.io"
+"alirezamt.github.io"
 
 Website address:
 
-"https://alirezamt53.github.io"
+"https://alirezamt.github.io"
 
 Deployment
 
@@ -68,13 +68,13 @@ To publish the website using GitHub Pages:
 
 GitHub Pages will publish the website at:
 
-https://alirezamt53.github.io
+https://alirezamt.github.io
 
 Contact
 
 For professional, scientific, or collaborative inquiries, please visit my GitHub profile.
 
-GitHub: "@alirezamt53" (https://github.com/alirezamt53)
+GitHub: "@alirezamt53" (https://github.com/alirezamt)
 
 ---
 
