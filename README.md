@@ -2,8 +2,8 @@ Alireza Mirab Toroghi | Personal Website
 
 Welcome to my personal website repository.
 
-🌐 Website: "https://alirezamt53.github.io" (https://alirezamt53.github.io)
-👤 GitHub: "@alirezamt53" (https://github.com/alirezamt53)
+🌐 Website: "https://alirezamt.github.io" (https://alirezamt53.github.io)
+👤 GitHub: "@alirezamt53" (https://github.com/alirezamt)
 
 ---
 
